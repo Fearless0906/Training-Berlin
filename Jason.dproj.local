@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/09/22 12:03:01.000.124,=C:\Users\cerebro_3\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/09/22 12:04:28.000.066,C:\Users\cerebro_3\Documents\Embarcadero\Studio\Projects\exercise.pas=C:\Users\cerebro_3\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/09/22 12:04:28.000.066,C:\Users\cerebro_3\Documents\Embarcadero\Studio\Projects\exercise.dfm=C:\Users\cerebro_3\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2025/09/22 14:09:09.000.614,C:\Users\cerebro_3\Documents\Embarcadero\Studio\Projects\Jason.dproj=C:\Users\cerebro_3\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2025/09/23 11:48:35.000.570,=C:\Users\cerebro_3\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/09/23 11:49:09.000.419,=C:\Users\cerebro_3\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/09/23 11:49:25.000.691,C:\Users\cerebro_3\Documents\Embarcadero\Studio\Projects\Unit2.dfm=C:\Users\cerebro_3\Documents\Embarcadero\Studio\Projects\exercise2.dfm</Transaction>
+    <Transaction>2025/09/23 11:49:25.000.691,C:\Users\cerebro_3\Documents\Embarcadero\Studio\Projects\Unit2.pas=C:\Users\cerebro_3\Documents\Embarcadero\Studio\Projects\exercise2.pas</Transaction>
+  </Transactions>
+</BorlandProject>

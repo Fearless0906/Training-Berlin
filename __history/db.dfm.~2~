@@ -1,0 +1,38 @@
+object DataModule1: TDataModule1
+  OldCreateOrder = False
+  Height = 405
+  Width = 747
+  object conn: TFDConnection
+    Params.Strings = (
+      'User_Name=SYSDBA'
+      'Password=masterkey'
+      'Server=localhost'
+      'Database=C:\Users\cerebro_3\Documents\Jason Training\JASON.IB'
+      'Port=3050'
+      'DriverID=IB')
+    Connected = True
+    Left = 136
+    Top = 104
+  end
+  object qry_subs: TFDQuery
+    Connection = conn
+    UpdateOptions.AssignedValues = [uvGeneratorName]
+    UpdateOptions.GeneratorName = 'subsid'
+    UpdateOptions.AutoIncFields = '0'
+    SQL.Strings = (
+      'SELECT * FROM SUBS'
+      ''
+      ';')
+    Left = 304
+    Top = 120
+  end
+  object brw_subs: TFDQuery
+    Connection = conn
+    SQL.Strings = (
+      'SELECT * FROM SUBS'
+      ''
+      ';')
+    Left = 400
+    Top = 128
+  end
+end

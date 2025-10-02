@@ -1,0 +1,86 @@
+object fusers: Tfusers
+  Left = 0
+  Top = 0
+  Caption = 'User Panel'
+  ClientHeight = 360
+  ClientWidth = 635
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object cxPageControl1: TcxPageControl
+    Left = 0
+    Top = 0
+    Width = 635
+    Height = 360
+    Align = alClient
+    TabOrder = 0
+    Properties.CustomButtons.Buttons = <>
+    ExplicitLeft = 280
+    ExplicitTop = 128
+    ExplicitWidth = 289
+    ExplicitHeight = 193
+    ClientRectBottom = 356
+    ClientRectLeft = 4
+    ClientRectRight = 631
+    ClientRectTop = 4
+  end
+  object cxGrid1: TcxGrid
+    Left = 8
+    Top = 0
+    Width = 619
+    Height = 291
+    TabOrder = 1
+    object cxGrid1DBTableView1: TcxGridDBTableView
+      Navigator.Buttons.CustomButtons = <>
+      ScrollbarAnnotations.CustomAnnotations = <>
+      DataController.Summary.DefaultGroupSummaryItems = <>
+      DataController.Summary.FooterSummaryItems = <>
+      DataController.Summary.SummaryGroups = <>
+    end
+    object cxGrid1Level1: TcxGridLevel
+      GridView = cxGrid1DBTableView1
+    end
+  end
+  object cxButton1: TcxButton
+    Left = 8
+    Top = 312
+    Width = 75
+    Height = 25
+    Caption = 'Add'
+    TabOrder = 2
+  end
+  object cxButton2: TcxButton
+    Left = 200
+    Top = 312
+    Width = 75
+    Height = 25
+    Caption = 'Delete'
+    TabOrder = 3
+  end
+  object cxButton3: TcxButton
+    Left = 104
+    Top = 312
+    Width = 75
+    Height = 25
+    Caption = 'Edit'
+    TabOrder = 4
+  end
+  object cxButton4: TcxButton
+    Left = 296
+    Top = 312
+    Width = 75
+    Height = 25
+    Caption = 'Close'
+    TabOrder = 5
+  end
+  object DataSource1: TDataSource
+    Left = 560
+    Top = 304
+  end
+end

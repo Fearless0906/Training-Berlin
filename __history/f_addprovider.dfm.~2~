@@ -1,0 +1,59 @@
+object Form2: TForm2
+  Left = 0
+  Top = 0
+  Caption = 'Add Provider'
+  ClientHeight = 299
+  ClientWidth = 337
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object cxPageControl1: TcxPageControl
+    Left = 0
+    Top = 0
+    Width = 337
+    Height = 299
+    Align = alClient
+    TabOrder = 0
+    Properties.CustomButtons.Buttons = <>
+    ExplicitLeft = 8
+    ExplicitTop = 8
+    ExplicitWidth = 289
+    ExplicitHeight = 193
+    ClientRectBottom = 295
+    ClientRectLeft = 4
+    ClientRectRight = 333
+    ClientRectTop = 4
+  end
+  object cxLabel1: TcxLabel
+    Left = 24
+    Top = 40
+    Caption = 'PROVIDER:'
+  end
+  object cxDBTextEdit1: TcxDBTextEdit
+    Left = 88
+    Top = 39
+    TabOrder = 2
+    Width = 121
+  end
+  object cxLabel2: TcxLabel
+    Left = 24
+    Top = 80
+    Caption = 'PHONE NO:'
+  end
+  object cxDBTextEdit2: TcxDBTextEdit
+    Left = 88
+    Top = 79
+    TabOrder = 4
+    Width = 121
+  end
+  object DataSource1: TDataSource
+    Left = 224
+    Top = 152
+  end
+end

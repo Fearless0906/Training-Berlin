@@ -1,0 +1,150 @@
+object fusers: Tfusers
+  Left = 0
+  Top = 0
+  Width = 651
+  Height = 399
+  AutoScroll = True
+  AutoSize = True
+  Caption = 'User Panel'
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  OnShow = FormShow
+  PixelsPerInch = 96
+  TextHeight = 13
+  object fusers: TcxPageControl
+    Left = 0
+    Top = 0
+    Width = 635
+    Height = 360
+    Align = alClient
+    TabOrder = 0
+    Properties.CustomButtons.Buttons = <>
+    ExplicitLeft = 280
+    ExplicitTop = 128
+    ExplicitWidth = 289
+    ExplicitHeight = 193
+    ClientRectBottom = 356
+    ClientRectLeft = 4
+    ClientRectRight = 631
+    ClientRectTop = 4
+  end
+  object cxGrid1: TcxGrid
+    Left = 8
+    Top = 0
+    Width = 619
+    Height = 291
+    TabOrder = 1
+    object cxGrid1DBTableView1: TcxGridDBTableView
+      DragMode = dmAutomatic
+      Navigator.Buttons.CustomButtons = <>
+      ScrollbarAnnotations.CustomAnnotations = <>
+      DataController.DataSource = DataSource1
+      DataController.Summary.DefaultGroupSummaryItems = <>
+      DataController.Summary.FooterSummaryItems = <>
+      DataController.Summary.SummaryGroups = <>
+      object cxGrid1DBTableView1ID: TcxGridDBColumn
+        DataBinding.FieldName = 'ID'
+      end
+      object cxGrid1DBTableView1LOGINNAME: TcxGridDBColumn
+        DataBinding.FieldName = 'LOGINNAME'
+        Width = 167
+      end
+      object cxGrid1DBTableView1LOGINPASSWORD: TcxGridDBColumn
+        DataBinding.FieldName = 'LOGINPASSWORD'
+        Width = 212
+      end
+      object cxGrid1DBTableView1NAME: TcxGridDBColumn
+        DataBinding.FieldName = 'NAME'
+        Width = 186
+      end
+      object cxGrid1DBTableView1ADMINISTRATOR: TcxGridDBColumn
+        DataBinding.FieldName = 'ADMINISTRATOR'
+        Width = 117
+      end
+      object cxGrid1DBTableView1CANCELLED: TcxGridDBColumn
+        DataBinding.FieldName = 'CANCELLED'
+        Width = 82
+      end
+      object cxGrid1DBTableView1CANCELLEDBY: TcxGridDBColumn
+        DataBinding.FieldName = 'CANCELLEDBY'
+        Width = 104
+      end
+      object cxGrid1DBTableView1CANCELLEDDATETIME: TcxGridDBColumn
+        DataBinding.FieldName = 'CANCELLEDDATETIME'
+        Width = 172
+      end
+      object cxGrid1DBTableView1CREATEDBY: TcxGridDBColumn
+        DataBinding.FieldName = 'CREATEDBY'
+        Width = 74
+      end
+      object cxGrid1DBTableView1UPDATEDBY: TcxGridDBColumn
+        DataBinding.FieldName = 'UPDATEDBY'
+        Width = 79
+      end
+      object cxGrid1DBTableView1UPDATEDDATETIME: TcxGridDBColumn
+        DataBinding.FieldName = 'UPDATEDDATETIME'
+        Width = 119
+      end
+      object cxGrid1DBTableView1ADDF: TcxGridDBColumn
+        DataBinding.FieldName = 'ADDF'
+        Width = 67
+      end
+      object cxGrid1DBTableView1EDITF: TcxGridDBColumn
+        DataBinding.FieldName = 'EDITF'
+        Width = 76
+      end
+      object cxGrid1DBTableView1DELETEF: TcxGridDBColumn
+        DataBinding.FieldName = 'DELETEF'
+        Width = 58
+      end
+      object cxGrid1DBTableView1CREATEDDATETIME: TcxGridDBColumn
+        DataBinding.FieldName = 'CREATEDDATETIME'
+      end
+    end
+    object cxGrid1Level1: TcxGridLevel
+      GridView = cxGrid1DBTableView1
+    end
+  end
+  object cxButton1: TcxButton
+    Left = 8
+    Top = 312
+    Width = 75
+    Height = 25
+    Caption = 'Add'
+    TabOrder = 2
+  end
+  object cxButton2: TcxButton
+    Left = 200
+    Top = 312
+    Width = 75
+    Height = 25
+    Caption = 'Delete'
+    TabOrder = 3
+  end
+  object cxButton3: TcxButton
+    Left = 104
+    Top = 312
+    Width = 75
+    Height = 25
+    Caption = 'Edit'
+    TabOrder = 4
+  end
+  object cxButton4: TcxButton
+    Left = 296
+    Top = 312
+    Width = 75
+    Height = 25
+    Caption = 'Close'
+    TabOrder = 5
+  end
+  object DataSource1: TDataSource
+    DataSet = Form1.brw_users
+    Left = 560
+    Top = 304
+  end
+end

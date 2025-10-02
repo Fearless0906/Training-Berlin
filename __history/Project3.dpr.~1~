@@ -1,0 +1,16 @@
+program Project3;
+
+uses
+  Vcl.Forms,
+  fom4 in 'fom4.pas' {Form1},
+  dm_1 in 'dm_1.pas' {dm1: TDataModule};
+
+{$R *.res}
+
+begin
+  Application.Initialize;
+  Application.MainFormOnTaskbar := True;
+  Application.CreateForm(TForm1, Form1);
+  Application.CreateForm(Tdm1, dm1);
+  Application.Run;
+end.

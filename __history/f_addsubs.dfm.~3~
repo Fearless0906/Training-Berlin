@@ -1,0 +1,106 @@
+object faddsubs: Tfaddsubs
+  Left = 0
+  Top = 0
+  Caption = 'New Subs'
+  ClientHeight = 484
+  ClientWidth = 430
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object cxPageControl1: TcxPageControl
+    Left = 0
+    Top = 0
+    Width = 430
+    Height = 484
+    Align = alClient
+    TabOrder = 0
+    Properties.CustomButtons.Buttons = <>
+    ExplicitLeft = 8
+    ClientRectBottom = 480
+    ClientRectLeft = 4
+    ClientRectRight = 426
+    ClientRectTop = 4
+  end
+  object f: TcxLabel
+    Left = 32
+    Top = 72
+    Caption = 'FIRST NAME'
+  end
+  object firstname: TcxTextEdit
+    Left = 118
+    Top = 71
+    TabOrder = 2
+    Width = 261
+  end
+  object cxLabel2: TcxLabel
+    Left = 32
+    Top = 120
+    Caption = 'MIDDLE NAME'
+  end
+  object middlename: TcxTextEdit
+    Left = 118
+    Top = 119
+    TabOrder = 4
+    Width = 261
+  end
+  object cxLabel3: TcxLabel
+    Left = 32
+    Top = 160
+    Caption = 'LAST NAME'
+  end
+  object lastname: TcxTextEdit
+    Left = 118
+    Top = 159
+    TabOrder = 6
+    Width = 261
+  end
+  object cxLabel4: TcxLabel
+    Left = 32
+    Top = 200
+    Caption = 'GENDER'
+  end
+  object cxLabel5: TcxLabel
+    Left = 32
+    Top = 240
+    Caption = 'ADDRESS'
+  end
+  object address: TcxTreeList
+    Left = 118
+    Top = 240
+    Width = 261
+    Height = 150
+    Bands = <>
+    Navigator.Buttons.CustomButtons = <>
+    ScrollbarAnnotations.CustomAnnotations = <>
+    TabOrder = 9
+  end
+  object gender: TcxComboBox
+    Left = 118
+    Top = 199
+    Properties.OnChange = genderPropertiesChange
+    TabOrder = 10
+    Width = 261
+  end
+  object cxButton1: TcxButton
+    Left = 118
+    Top = 424
+    Width = 180
+    Height = 25
+    Caption = 'Save'
+    TabOrder = 11
+  end
+  object cxButton2: TcxButton
+    Left = 304
+    Top = 424
+    Width = 75
+    Height = 25
+    Caption = 'Close'
+    TabOrder = 12
+  end
+end

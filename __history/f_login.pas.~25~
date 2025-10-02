@@ -1,0 +1,81 @@
+﻿unit f_login;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, dxBarBuiltInMenu, cxGraphics,
+  cxControls, cxLookAndFeels, cxLookAndFeelPainters, dxSkinsCore, dxSkinBasic,
+  dxSkinBlack, dxSkinBlue, dxSkinBlueprint, dxSkinCaramel, dxSkinCoffee,
+  dxSkinDarkroom, dxSkinDarkSide, dxSkinDevExpressDarkStyle,
+  dxSkinDevExpressStyle, dxSkinFoggy, dxSkinGlassOceans, dxSkinHighContrast,
+  dxSkiniMaginary, dxSkinLilian, dxSkinLiquidSky, dxSkinLondonLiquidSky,
+  dxSkinMcSkin, dxSkinMetropolis, dxSkinMetropolisDark, dxSkinMoneyTwins,
+  dxSkinOffice2007Black, dxSkinOffice2007Blue, dxSkinOffice2007Green,
+  dxSkinOffice2007Pink, dxSkinOffice2007Silver, dxSkinOffice2010Black,
+  dxSkinOffice2010Blue, dxSkinOffice2010Silver, dxSkinOffice2013DarkGray,
+  dxSkinOffice2013LightGray, dxSkinOffice2013White, dxSkinOffice2016Colorful,
+  dxSkinOffice2016Dark, dxSkinOffice2019Black, dxSkinOffice2019Colorful,
+  dxSkinOffice2019DarkGray, dxSkinOffice2019White, dxSkinPumpkin, dxSkinSeven,
+  dxSkinSevenClassic, dxSkinSharp, dxSkinSharpPlus, dxSkinSilver,
+  dxSkinSpringtime, dxSkinStardust, dxSkinSummer2008, dxSkinTheAsphaltWorld,
+  dxSkinTheBezier, dxSkinsDefaultPainters, dxSkinValentine,
+  dxSkinVisualStudio2013Blue, dxSkinVisualStudio2013Dark,
+  dxSkinVisualStudio2013Light, dxSkinVS2010, dxSkinWhiteprint,
+  dxSkinXmas2008Blue, cxContainer, cxEdit, Vcl.Menus, Data.DB, Vcl.StdCtrls,
+  cxButtons, cxTextEdit, cxDBEdit, cxLabel, cxPC;
+
+type
+  Tflogin = class(TForm)
+    cxTextEditUsername: TcxPageControl;
+    cxLabel1: TcxLabel;
+    cxLabel2: TcxLabel;
+    cxButton1: TcxButton;
+    cxButton2: TcxButton;
+    DataSource1: TDataSource;
+    cxDBTextEdit1: TcxDBTextEdit;
+    cxTextEditPassword: TcxDBTextEdit;
+    procedure cxButton1Click(Sender: TObject);
+    procedure FormShow(Sender: TObject);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  flogin: Tflogin;
+
+implementation
+
+{$R *.dfm}
+
+uses fom4;
+
+procedure Tflogin.cxButton1Click(Sender: TObject);
+begin
+  Form1.qry_users.Close;
+  Form1.qry_users.SQL.Text :=
+    'SELECT * FROM users WHERE loginname = :uname AND loginpassword = :pwd';
+  Form1.qry_users.ParamByName('uname').AsString := cxTextEditUsername.Text;
+  Form1.qry_users.ParamByName('pwd').AsString := cxTextEditPassword.Text;
+  Form1.qry_users.Open;
+
+  if not Form1.qry_users.IsEmpty then
+  begin
+    ShowMessage('Welcome ' + Form1.qry_users.FieldByName('loginname').AsString + '!');
+    ModalResult := mrOk;  // closes the login form with mrOk
+  end
+  else
+  begin
+    ShowMessage('Invalid username or password.');
+    cxTextEditPassword.SetFocus;
+  end;
+end;
+
+procedure Tflogin.FormShow(Sender: TObject);
+begin
+  cxTextEditUsername.SetFocus;
+end;
+
+end.

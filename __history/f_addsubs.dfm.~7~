@@ -1,0 +1,113 @@
+object faddsubs: Tfaddsubs
+  Left = 0
+  Top = 0
+  Caption = 'New Subs'
+  ClientHeight = 484
+  ClientWidth = 430
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object cxPageControl1: TcxPageControl
+    Left = 0
+    Top = 0
+    Width = 430
+    Height = 484
+    Align = alClient
+    TabOrder = 0
+    Properties.CustomButtons.Buttons = <>
+    ExplicitLeft = 8
+    ClientRectBottom = 480
+    ClientRectLeft = 4
+    ClientRectRight = 426
+    ClientRectTop = 4
+  end
+  object f: TcxLabel
+    Left = 32
+    Top = 72
+    Caption = 'FIRST NAME'
+  end
+  object cxLabel2: TcxLabel
+    Left = 32
+    Top = 120
+    Caption = 'MIDDLE NAME'
+  end
+  object cxLabel3: TcxLabel
+    Left = 32
+    Top = 160
+    Caption = 'LAST NAME'
+  end
+  object cxLabel4: TcxLabel
+    Left = 32
+    Top = 200
+    Caption = 'GENDER'
+  end
+  object cxLabel5: TcxLabel
+    Left = 32
+    Top = 240
+    Caption = 'ADDRESS'
+  end
+  object faddress: TcxTreeList
+    Left = 118
+    Top = 240
+    Width = 261
+    Height = 150
+    Bands = <>
+    Navigator.Buttons.CustomButtons = <>
+    ScrollbarAnnotations.CustomAnnotations = <>
+    TabOrder = 6
+  end
+  object cxButton1: TcxButton
+    Left = 118
+    Top = 424
+    Width = 180
+    Height = 25
+    Caption = 'Save'
+    TabOrder = 7
+    OnClick = cxButton1Click
+  end
+  object cxButton2: TcxButton
+    Left = 304
+    Top = 424
+    Width = 75
+    Height = 25
+    Caption = 'Close'
+    TabOrder = 8
+  end
+  object cxTextEdit1: TcxTextEdit
+    Left = 118
+    Top = 71
+    Properties.OnChange = fnamePropertiesChange
+    TabOrder = 9
+    Width = 261
+  end
+  object cxTextEdit2: TcxTextEdit
+    Left = 118
+    Top = 116
+    Properties.OnChange = fnamePropertiesChange
+    TabOrder = 10
+    Width = 261
+  end
+  object cxTextEdit3: TcxTextEdit
+    Left = 118
+    Top = 159
+    Properties.OnChange = fnamePropertiesChange
+    TabOrder = 11
+    Width = 261
+  end
+  object cxComboBox1: TcxComboBox
+    Left = 118
+    Top = 199
+    Properties.Items.Strings = (
+      'FEMALE'
+      'MALE')
+    TabOrder = 12
+    Text = 'FEMALE'
+    Width = 261
+  end
+end
